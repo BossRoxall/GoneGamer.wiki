@@ -24,15 +24,13 @@ http://www.github.com/YourUserName/GoneGamer
 
 and find the clone link around the middle of the page on the far right side. Click the SSH hyperlink in the tiny text under the link, and copy the new link that turns up. Head to your shell where your Git was installed, change your directory (cd) to where you'd like the repo to be installed locally, and run the command: 
 
-```git clone that_link``` 
+``` git clone that_link```
 
-where "that_link" should look something like: 
-
-```git@github.com:YourUserName/GoneGamer.git``` 
+where "that_link" should look something like: ``` git@github.com:YourUserName/GoneGamer.git```
 
 and hit enter! This will install the repo locally. Now, change directory into that file and run the command: 
 
-```git remote add some-nickname git@github.com:SuperSephy/GoneGamer.git```
+``` git remote add some-nickname git@github.com:SuperSephy/GoneGamer.git ```
 
  and this will add my remote as a linked repo. The "some-nickname" can be anything you want, for instance, I usually use initials so my command would look like: 
 
