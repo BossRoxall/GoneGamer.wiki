@@ -19,7 +19,7 @@ Next, if you haven't already, register with GitHub. This will be out sub-version
 
 Before you go any farther, I recommend setting up an SSH key. [This tutorial](https://help.github.com/articles/generating-ssh-keys/#platform-windows) should walk you through the process. 
 
-Once you have that set up, you should be able to return to your fork of the GoneGamer repo (which should be at something like:
+Once you have that set up, you should be able to return to your fork of the GoneGamer repo - which should be at something like:
 
 http://www.github.com/YourUserName/GoneGamer 
 
