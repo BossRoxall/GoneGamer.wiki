@@ -4,9 +4,10 @@ This should help walk you through the install and set up process for working on 
 
 ## Local Command Line and Terminal Work
 
-First up, I recommend getting a solid environment on your computer. For windows, Powershell is recommended, but you may also need the [git shell](https://windows.github.com/). Additionally, [you can find a pretty friendly tutorial here.](https://git-scm.com/book/en/v2/Getting-Started-The-Command-Line) 
+First up, I recommend getting a solid environment on your computer. For windows, Powershell is recommended, but you may also need the [git shell](https://windows.github.com/). Additionally, [you can find a pretty friendly tutorial here](https://git-scm.com/book/en/v2/Getting-Started-The-Command-Line).
+For Mac, I recommend either [iTerm2[(https://www.iterm2.com/) or [TotalTerminal](http://totalterminal.binaryage.com/) due to their handy customization and hot-key options. 
 
-You'll also want to install npm and bower. [Here is a how-to on installing npm - Node Package Manager.](http://blog.teamtreehouse.com/install-node-js-npm-windows) Now, to install bower, all you should have to do is use the command 
+You'll also want to install npm and bower. [Here is a how-to on installing npm - Node Package Manager - for windows](http://blog.teamtreehouse.com/install-node-js-npm-windows). Or if you're on Mac, [head here](http://blog.teamtreehouse.com/install-node-js-npm-mac) . Now, to install bower, all you should have to do is use the command 
 
 ```npm install -g bower``` 
 
