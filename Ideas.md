@@ -2,19 +2,37 @@
 - Rolls:
     - Add Rock/Paper/Scissors mechanic to chat window
     - Luck rolls in the background:
-    - Every roll has luck - If succeeds: something even cooler happens / if fails, unexpected miss 
+        - Every roll also displays a luck roll? 
+            - Or maybe only epic fails?
+            - Epic wins?
+            - Rolls < 5?
+            - Only if a 10 is rolled?
+        - If succeeds: something even cooler happens
+        - If fails, unexpected results? 
 - Status effects:
     - Poisoning
     - Breath
     - Cold/Heat
     - Stun
 - Damage Related Effects:
-    - Bleeding
-    - Venom
-    - Stun - If % of health lost in 1 hit
-    - Exhaustion - Low energy/life: reduces stats? DoT? No Effect?
+    - Bad:
+        - Berserk
+        - Bleeding
+        - Exhaustion - Low energy/life: reduces stats? DoT? No Effect?
+        - Knockback
+        - Stun - If % of health lost in 1 hit
+        - Venom
+    - Good:
+        - Bravery - limits/eliminates stun/knockback
+        - Faith/Belief - Increases Magic/Ki effects
+        - Invincibility/Shielded
+        - Invisiblity/Vanish
+        - Null Magic/Chakra/Ki - Androids/Ninjas/Mages
+        - Reflect
+        - Regen
     - Upgrade round tracking to include
     - Groupings, Delay/Effect tracking (i.e. stun)
+        - Relative speed stats for Haste/Slow-like effects? Double attacks per round?
 
 ## Game Creation/Management Page:
 - Define:
