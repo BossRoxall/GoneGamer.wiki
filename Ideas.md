@@ -58,7 +58,7 @@
         - Regen
         - Sap: Absorbs % of damage dealt
     - Upgrade round tracking to include
-    - Groupings, Delay/Effect tracking (i.e. stun)
+        - Groupings, Delay/Effect tracking (i.e. stun)
         - Relative speed stats for Haste/Slow-like effects? Double attacks per round?
 
 ## Game Creation/Management Page:
