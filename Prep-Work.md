@@ -23,24 +23,37 @@ Before you go any farther, I recommend setting up an SSH key. The process is pre
 ###Windows
 
 First, copy this command into the BASH SHELL
+
 ```ssh-keygen -t rsa -b 4096 -C "your_email@example.com"```
+
 Obviously, change the your_email@example.com to your email address but leave the double quotes in!
 Next it will ask you to specify a location if you don't want the default - I HIGHLY recommend just taking the default, you can just push "enter"/"return" here.
 Next, you'll be asked for a passphrase, pick something you'll remember - you're going to need to type this anytime you want to save a new ssh connection - so you won't use it often, but its an important one. After that you'll type it a second time to confirm it.
 This will return a complicated little confirmation shpeal, but no worries. 
 Now, (still in the git bash), run the command:
+
 ```ssh-agent -s```
+
 This just essentially tunrs on the proper ssh keygen. 
 Now run: 
+
 ```ssh-add ~/.ssh/id_rsa```
+
 if you saved the file mentioned earlier in the default directory. If you saved it somewhere else, put that filepath instead of ~/.ssh/id_rsa.
 Next up, a somple command:
+
 ```clip < ~/.ssh/id_rsa.pub```
+
 which copies your ssh key to your clipboard.
 Now just head on over to your Gitbub account, under the settings tab, find the SSH Keys section, and click "Add SSH Key". Copy that bad boy in there. 
 Now just confirm that it worked! You can either head back to your git bash or switch to your powershell - you should be done with the git bash if you want to uninstall it - and run:
+
 ```ssh -T git@github.com```
-You'll be prompted with a quick Y/N question - Are you sure you want to connect to github? YES! And you should see ```Hi username! You've successfully authenticated, but GitHub does not provide shell access.```
+
+You'll be prompted with a quick Y/N question - Are you sure you want to connect to github? YES! And you should see 
+
+```Hi username! You've successfully authenticated, but GitHub does not provide shell access.```
+
 SSH Set Up Successful!
 
 ------
