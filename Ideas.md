@@ -10,17 +10,25 @@
         - If succeeds: something even cooler happens
         - If fails, unexpected results? 
 - Status effects:
-    - Poisoning
-    - Breath
-    - Cold/Heat
-    - Stun
-- Damage Related Effects:
     - Bad:
+        - Blind
+        - Breath
+        - Cold/Heat
         - Berserk
         - Bleeding
-        - Exhaustion - Low energy/life: reduces stats? DoT? No Effect?
-        - Knockback
-        - Stun - If % of health lost in 1 hit
+        - Exhaustion 
+            - Low energy/life: 
+                - reduces stats? 
+                - DoT? 
+                - Bonus to stats if Will > X? 
+                - No Effect?
+        - Knockback 
+            - If hit by much bigger opponent
+            - Attack Effect
+        - Poisoning
+        - Stun 
+            - If % of health lost in 1 hit
+            -Attack Effect
         - Venom
     - Good:
         - Bravery - limits/eliminates stun/knockback
