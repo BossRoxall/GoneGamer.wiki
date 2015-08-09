@@ -11,18 +11,26 @@
         - If fails, unexpected results? 
 - Status effects:
     - Bad:
-        - Blind
-        - Breath
-        - Cold/Heat
         - Berserk
         - Bleeding
+        - Blind
+        - Breath (If holding breath during fight / event)
+        - Cold/Heat
         - Exhaustion 
             - Low energy/life: 
                 - reduces stats? 
                 - DoT? 
                 - Bonus to stats if Will > X? 
                 - No Effect?
-        - Knockback 
+        - Disable/Freeze
+        - Fear
+            - Roll 2 Dice: first is rounds, second is effect
+                - 1 = Worried: Minus to Attack/Defense
+                - 2 = Intimidated: Target can't attack caster for X rounds 
+                - 3 =  Afraid: ???
+                - 4 =  Terrified: Target(s)
+                - Max = Target(s) can't move/participate for X rounds
+        - Knock-back 
             - If hit by much bigger opponent
             - Attack Effect
         - Poisoning
