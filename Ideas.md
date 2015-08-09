@@ -11,31 +11,41 @@
         - If fails, unexpected results? 
 - Status effects:
     - Bad:
+        - Addle: Forget how to perform 1 random ability
         - Berserk
-        - Bleeding
         - Blind
         - Breath (If holding breath during fight / event)
         - Cold/Heat
+        - DoT's
+            - Bleeding
+            - Burning
+            - Poisoning
         - Exhaustion 
             - Low energy/life: 
                 - reduces stats? 
                 - DoT? 
                 - Bonus to stats if Will > X? 
                 - No Effect?
-        - Disable/Freeze
+        - Disable/Freeze/Stop/Paralyze/Petrify
+            - Different ways to achieve same outcome
+            - Different ways to fix
         - Fear
             - Roll 2 Dice: first is rounds, second is effect
-                - 1 = Worried: Minus to Attack/Defense
-                - 2 = Intimidated: Target can't attack caster for X rounds 
-                - 3 =  Afraid: ???
-                - 4 =  Terrified: Target(s)
-                - Max = Target(s) can't move/participate for X rounds
+                - 1 = Intimidated: Target(s) can't attack caster for X rounds
+                - 2 = Doubt/Worried: Target(s) get minus to Stats  
+                - 3 = Afraid: Target(s) ...?
+                - 4 = Panic: Target(s) can act, but perform actions randomly
+                - 5 = Terrified: Target(s) actively run away from the field
+                - 6 = Paralysis: Target(s) can't move/participate for X rounds
         - Knock-back 
             - If hit by much bigger opponent
             - Attack Effect
-        - Poisoning
-        - Stun 
-            - If % of health lost in 1 hit
+        - Rage: Temporary boost to specific stat
+            - Linked to being hit a number of times in a fight?
+        - Reverse: Reverses effects of damage and healing
+        - Silence: Can't attack with chakra/magic/ki
+        - Stun/Stagger 
+            - If % of health lost in 1 hit/round
             -Attack Effect
         - Venom
     - Good:
@@ -46,6 +56,7 @@
         - Null Magic/Chakra/Ki - Androids/Ninjas/Mages
         - Reflect
         - Regen
+        - Sap: Absorbs % of damage dealt
     - Upgrade round tracking to include
     - Groupings, Delay/Effect tracking (i.e. stun)
         - Relative speed stats for Haste/Slow-like effects? Double attacks per round?
