@@ -81,6 +81,12 @@
         - Power Sensing
 	- Power Suppression
 	- Jutsu (arranged by level)
+    - What Character choices are available:
+        - Are there Races? Classes? Jobs?
+        - If there are any limitations - i.e.
+            - Only humans can be clerics
+            - Only females can be sorceresses/magic users
+            - Only characters Spd or Agi > 10 can be theives
     - Which stores the characters will have access to, and which items that will be available
 	- Apothecary, Grocery, Supplies, Weapons
     - Upload Documents:
